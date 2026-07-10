@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Mini Job Portal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="login">
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">Mini Job Portal</div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="jobs.html" data-page="jobs">Jobs</a></li>
+        <li><a href="register.html" data-page="register">Register</a></li>
+        <li><a href="login.html" id="navAuthLink" data-page="login">Login</a></li>
+        <li><a href="profile.html" data-page="profile">Profile</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="form-wrapper">
+    <h2>Login</h2>
+    <form id="loginForm" novalidate>
+      <div class="form-group">
+        <label for="loginEmail">Email</label>
+        <input type="text" id="loginEmail" placeholder="Enter your email" />
+      </div>
+      <div class="form-group">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" placeholder="Enter your password" />
+      </div>
+      <button type="submit" class="submit-btn">Login</button>
+    </form>
+    <div class="message-box" id="loginMessage"></div>
+    <p class="form-footer-text">Don't have an account? <a href="register.html">Register here</a></p>
+  </div>
+  <footer>
+    <p>&copy; <span id="year"></span> Mini Job Portal. Built as a college mini project.</p>
+  </footer>
+  <script src="js/jobs.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

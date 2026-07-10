@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Job Portal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">Mini Job Portal</div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="jobs.html" data-page="jobs">Jobs</a></li>
+        <li><a href="register.html" data-page="register">Register</a></li>
+        <li><a href="login.html" id="navAuthLink" data-page="login">Login</a></li>
+        <li><a href="profile.html" data-page="profile">Profile</a></li>
+      </ul>
+    </div>
+  </nav>
+  <section class="hero">
+    <div class="container">
+      <h1>Find Your Dream Job</h1>
+      <p>Search from hundreds of jobs posted by top companies</p>
+      <form class="search-bar" id="homeSearchForm">
+        <input type="text" id="homeSearchInput" placeholder="Search jobs by title, company or location..." />
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </section>
+  <div class="container">
+    <h2 class="section-title">Featured Jobs</h2>
+    <div class="job-list" id="featuredJobs">
+    </div>
+  </div>
+  <footer>
+    <p>&copy; <span id="year"></span> Mini Job Portal. Built as a college mini project.</p>
+  </footer>
+  <script src="js/jobs.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - Mini Job Portal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="register">
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">Mini Job Portal</div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="jobs.html" data-page="jobs">Jobs</a></li>
+        <li><a href="register.html" data-page="register">Register</a></li>
+        <li><a href="login.html" id="navAuthLink" data-page="login">Login</a></li>
+        <li><a href="profile.html" data-page="profile">Profile</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="form-wrapper">
+    <h2>Create an Account</h2>
+    <form id="registerForm" novalidate>
+      <div class="form-group">
+        <label for="regName">Full Name</label>
+        <input type="text" id="regName" placeholder="Enter your full name" />
+        <span class="error-text" id="regNameError"></span>
+      </div>
+      <div class="form-group">
+        <label for="regEmail">Email</label>
+        <input type="text" id="regEmail" placeholder="Enter your email" />
+        <span class="error-text" id="regEmailError"></span>
+      </div>
+      <div class="form-group">
+        <label for="regPhone">Phone Number</label>
+        <input type="text" id="regPhone" placeholder="10-digit phone number" />
+        <span class="error-text" id="regPhoneError"></span>
+      </div>
+      <div class="form-group">
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" placeholder="At least 6 characters" />
+        <span class="error-text" id="regPasswordError"></span>
+      </div>
+      <div class="form-group">
+        <label for="regConfirmPassword">Confirm Password</label>
+        <input type="password" id="regConfirmPassword" placeholder="Re-enter your password" />
+        <span class="error-text" id="regConfirmError"></span>
+      </div>
+      <button type="submit" class="submit-btn">Register</button>
+    </form>
+    <div class="message-box" id="registerMessage"></div>
+    <p class="form-footer-text">Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+  <footer>
+    <p>&copy; <span id="year"></span> Mini Job Portal. Built as a college mini project.</p>
+  </footer>
+  <script src="js/jobs.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

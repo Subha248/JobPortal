@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile - Mini Job Portal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="profile">
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">Mini Job Portal</div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="jobs.html" data-page="jobs">Jobs</a></li>
+        <li><a href="register.html" data-page="register">Register</a></li>
+        <li><a href="login.html" id="navAuthLink" data-page="login">Login</a></li>
+        <li><a href="profile.html" data-page="profile">Profile</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="profile-card" id="profileSection">
+    <h2>My Profile</h2>
+    <div class="profile-row">
+      <span>Name</span>
+      <span id="profileName"></span>
+    </div>
+    <div class="profile-row">
+      <span>Email</span>
+      <span id="profileEmail"></span>
+    </div>
+    <div class="profile-row">
+      <span>Phone</span>
+      <span id="profilePhone"></span>
+    </div>
+    <div class="applied-list">
+      <h3>Applied Jobs</h3>
+      <div id="appliedJobsList"></div>
+    </div>
+    <button class="logout-btn" id="profileLogoutBtn">Logout</button>
+  </div>
+  <footer>
+    <p>&copy; <span id="year"></span> Mini Job Portal. Built as a college mini project.</p>
+  </footer>
+  <script src="js/jobs.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
